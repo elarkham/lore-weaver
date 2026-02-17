@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Project internals
+scripts/
+.proto/
+.claude/
+
+# Novel data (keep the directory structure only)
+novels/*
+!novels/.gitkeep
+
+# Generated/debug artifacts
+output.json
+test.html
+batch_errors.json

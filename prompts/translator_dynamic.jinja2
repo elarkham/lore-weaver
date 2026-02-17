@@ -1,0 +1,23 @@
+---
+### Local Entity Map for this Chapter:
+{% if local_entity_map %}
+{% for key, entity in local_entity_map.items() %}
+- **{{ key }}:** {{ entity }}
+{% endfor %}
+{% else %}
+(None for this chapter)
+{% endif %}
+---
+### Chapter Glossary:
+{% if glossary_rules %}
+{% for rule in glossary_rules %}
+- {{ rule }}
+{% endfor %}
+{% else %}
+(None for this chapter)
+{% endif %}
+---
+
+### HTML to Translate:
+
+{{ annotated_html }}

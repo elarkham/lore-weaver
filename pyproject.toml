@@ -1,0 +1,27 @@
+# pyproject.toml
+
+[project]
+name = "loreweaver"
+version = "0.1.0"
+description = "A context-aware narrative translation pipeline."
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]",
+    "httpx",
+    "jinja2",
+    "pydantic-settings",
+    "pydantic",
+    "openai",
+    "beautifulsoup4",
+    "anthropic",
+    "google-genai",
+    "aiofiles",
+]
+
+[tool.uv]
+package = true
+
+[project.scripts]
+# This makes the `loreweaver` command available after running `uv sync`
+loreweaver = "loreweaver.cli:app"
